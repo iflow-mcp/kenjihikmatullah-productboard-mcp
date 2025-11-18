@@ -1,5 +1,5 @@
 {
-  "name": "productboard-mcp",
+  "name": "@iflow-mcp/productboard-mcp",
   "version": "1.0.1",
   "description": "Integrate the Productboard API into agentic workflows via MCP",
   "author": "Kenji Hikmatullah",
@@ -11,7 +11,7 @@
   },
   "type": "module",
   "bin": {
-    "notion": "./build/index.js"
+    "productboard-mcp": "./build/index.js"
   },
   "files": [
     "build"
